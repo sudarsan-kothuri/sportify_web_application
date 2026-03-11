@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">   
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Page</title>
+    <link rel="stylesheet" href="stylings.css">
+    <body>
+        <header class="header" id="header">
+            <div class="logo">
+                Sportify
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
+                    <li>
+                        <a href="#">Categories</a>
+                    </li>
+                    <li>
+                        <a href="#">Products</a>
+                    </li>
+                    <li>
+                        <a href="#">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <section class="banner">
+            <div class="slide">
+                <div class="overlay">
+                    <div class="details">
+                        <p>All your <span class="highlight">sports</span> need at one place</p>
+                        <button class="main_bt">Explore now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories">
+
+            <h1 class="section_title">Featured categories</h1>
+
+            <div class="content">
+
+                <div class="category">
+                    <div class="cat_details">
+                        For Him
+                    </div>
+                </div>
+                <div class="category">
+                    <div class="cat_details">
+                        For Her
+                    </div>
+                </div>
+                <div class="category">
+                   <div class="cat_details">
+                        Equipments
+                    </div>
+                </div>
+                <div class="category">
+                    <div class="cat_details">
+                        For kids
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="products">
+
+            <h1 class="section_title">New Products</h1>
+            
+            <div class="product_content">
+
+                <div class="product">
+                    <div class="product_img">
+                        <img src="https://images.pexels.com/photos/4164849/pexels-photo-4164849.jpeg" alt="product">
+                    </div>
+                    <div class="product_details">
+                            <h1>Dumbells</h1>
+                            <p>10kg Hand-Made Dumbell</p>
+                            <h2>$20</h2>
+                            <button>Buy Now</button>
+                            <button>Add to cart</button>
+                        </div>
+                </div>
+                <div class="product">
+                    <div class="product_img">
+                        <img src="https://images.pexels.com/photos/8148577/pexels-photo-8148577.jpeg" alt="product">
+                    </div>
+                    <div class="product_details">
+                            <h1>Tshirt</h1>
+                            <p>Men.</p>
+                            <h2>$8</h2>
+                            <button>Buy Now</button>
+                            <button>Add to cart</button>
+                        </div>
+                </div>
+                <div class="product">
+                    <div class="product_img">
+                        <img src="https://images.pexels.com/photos/8455587/pexels-photo-8455587.jpeg" alt="product">
+                    </div>
+                    <div class="product_details">
+                            <h1>Bottle shaker</h1>
+                            <p>For gym freaks.</p>
+                            <h2>$10</h2>
+                            <button>Buy Now</button>
+                            <button>Add to cart</button>
+                        </div>
+                </div>
+                <div class="product">
+                    <div class="product_img">
+                        <img src="https://images.pexels.com/photos/2035066/pexels-photo-2035066.jpeg" alt="product">
+                    </div>
+                    <div class="product_details">
+                            <h1>yoga dress</h1>
+                            <p>cotton cloth</p>
+                            <h2>$15</h2>
+                            <button>Buy Now</button>
+                            <button>Add to cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            window.onscroll=function()
+            {
+                if(window.scrollY>=100)
+            {
+                document.getElementById("header").style.backgroundColor="#000000";
+            }
+            else
+            {
+                document.getElementById("header").style.backgroundColor="transparent";
+            }
+                
+            }
+        </script>
+    </body>
+</html>
